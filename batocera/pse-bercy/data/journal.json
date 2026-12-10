@@ -1,0 +1,166 @@
+{
+ "depot": "pse-bercy",
+ "genere": "2026-12-10",
+ "modules": [
+  {
+   "m": "00-10 ANSSI - Rapport d'incident sur les cyberattaques ayant touché la DGFiP (2026)",
+   "ajout": "2026-09-29",
+   "maj": "2026-10-07"
+  },
+  {
+   "m": "02-50 Bercy Vert - Stratégie ministérielle Économie durable et décarbonée",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "04-30 DGFiP - Rapport annuel 2024 Transformation et Performance",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "04-40 DGFiP - Schéma directeur du numérique et des SI",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "04-70 Facturation électronique - Guide pratique de démarrage",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "05-10 COM-1 Modernisation de la Gestion Publique et de la Fiscalité française",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "05-20 COM-2 Modernisation et Proximité L'Engagement de Service",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "05-30 COM-3 DGFiP Une Nouvelle Culture de l'Accompagnement et du Conseil",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "05-40 COM-4 Stratégie RH 2023-2027 Accompagner, Attirer et Innover",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "05-50 COM-5 Stratégie et Transformation du Système d’Information",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "05-60 COM-6 Stratégie EcoFiP Plan de Transition Écologique",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "05-70 COM-7 Modernisation du Pilotage et Accompagnement",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "05-80 COM-8 La trajectoire de crédits et d’emplois 2023-2027",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-10 DGFIP L'Architecture et l'Organisation du Contrôle Fiscal Français",
+   "ajout": "2026-04-06",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-20 DGFIP L'Architecture de la Gestion Fiscale et Foncière en France",
+   "ajout": "2026-04-06",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-30 Direction de l'Immobilier de l'État (DIE) - Rapport annuel 2025",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-31 DG Trésor - Les temps forts 2025",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-32 Rapport d'activité 2025 des ministères économiques et financiers (DGFiP)",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-33 Secrétariat général des ministères économiques et financiers - Rapport d'activité 2025",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-34 Contrôle général économique et financier (CGEFI) - Rapport d'activité 2025",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-35 DGCCRF - Rapport d'activité 2025",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-36 Direction générale des Entreprises (DGE) - Rapport d'activité 2025",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-37 Direction des Achats de l'État (DAE) - Rapport d'activité 2025",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-38 Conseil général de l'Économie (CGE) - Rapport d'activité 2025",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-39 Agence française anticorruption (AFA) - Rapport d'activité 2025",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-40 Rapport d'activité Tracfin 2025 - Tome 1",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-41 SISSE - La sécurité économique au quotidien en 29 fiches pratiques",
+   "ajout": "2026-09-24",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-42 DGE et ANSSI - La cybersécurité pour les TPE et PME en 13 questions",
+   "ajout": "2026-09-24",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "08-43 IGF - Taxe d'habitation et GMBI (1) - Une taxe résiduelle entre incitation et rendement",
+   "ajout": "2026-10-14",
+   "maj": "2026-10-14"
+  },
+  {
+   "m": "08-44 IGF - Taxe d'habitation et GMBI (2) - Collecte des données, erreurs et dégrèvements",
+   "ajout": "2026-10-14",
+   "maj": "2026-10-14"
+  },
+  {
+   "m": "08-45 IGF - Taxe d'habitation et GMBI (3) - Onze propositions et révision des bases foncières",
+   "ajout": "2026-10-14",
+   "maj": "2026-10-14"
+  },
+  {
+   "m": "08-46 DGFiP - Lexique des concepts fiscaux",
+   "ajout": "2026-10-31",
+   "maj": "2026-10-31"
+  }
+ ]
+}
