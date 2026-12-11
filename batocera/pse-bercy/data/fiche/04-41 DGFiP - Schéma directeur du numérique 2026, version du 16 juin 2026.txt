@@ -1,0 +1,327 @@
+SYNTHÈSE DU SCHÉMA DIRECTEUR DU NUMÉRIQUE deux mille vingt-six DE LA DGFIP.
+
+LEXIQUE COMPLET.
+
+      Le sigle DGFiP désigne la Direction Générale des Finances Publiques.
+
+      Le sigle SSI désigne le Service des Systèmes d’Information qui assure le pilotage, la fabrication et l'exploitation des produits numériques.
+
+      Le sigle DTNum désigne la Délégation à la Transformation Numérique qui porte l'accélération de la transformation numérique de la DGFiP.
+
+      Le sigle IA désigne l'intelligence artificielle qui est utilisée pour l'optimisation des processus, le ciblage de la fraude ou l'assistance aux agents.
+
+      Le sigle UX désigne l'expérience utilisateur qui consiste en une démarche centrée sur les besoins et les comportements des utilisateurs.
+
+      Le sigle RGAA désigne le Référentiel Général d’Amélioration de l’Accessibilité qui engage les administrations à respecter l'égalité des droits pour les personnes handicapées.
+
+      Le sigle Cloud désigne un ensemble d'infrastructures mobilisables sous forme de programmes, dont la DGFiP utilise l'offre interministérielle NUBO.
+
+      Le sigle DevOps désigne un mode d'organisation regroupant les pratiques de développement et d'exploitation pour favoriser la collaboration et le déploiement continu.
+
+      Le sigle API désigne une interface standardisant l'échange d'information entre logiciels pour favoriser la réutilisation des données.
+
+      Le sigle RGPD désigne le Règlement Général sur la Protection des Données qui encadre l'utilisation des données personnelles.
+
+      Le sigle ANSSI désigne l'Agence nationale de la sécurité des systèmes d'information qui contrôle le Référentiel Général de Sécurité.
+
+      Le sigle MOA désigne la maîtrise d'ouvrage qui est un métier renforcé pour accompagner l'évolution du système d'information.
+
+COURS DÉTAILLÉ.
+
+I. PRÉSENTATION ET CONTEXTE DU SYSTÈME D'INFORMATION.
+
+   A. Vision stratégique et enjeux de la direction générale.
+
+      La DGFiP porte une vision du numérique qui vise à faciliter le travail des agents et à simplifier l'expérience des citoyens. Cette feuille de route cherche à renforcer le système d'information dans sa souveraineté et au service de toutes les parties prenantes.
+
+      Les enjeux majeurs incluent la consolidation de la sécurité et de la souveraineté dans un cadre interministériel en mouvement. La direction doit garantir la résilience du SI et la protection de chaque donnée confiée pour tenir ses engagements.
+
+      La stratégie repose sur l'efficience, l'efficacité et l'utilisation de l'intelligence artificielle responsable. L'innovation doit permettre de guider l'usager, de détecter la fraude et de libérer l'agent des tâches répétitives.
+
+      Le numérique est au cœur des missions régaliennes pour assurer la bonne gestion des deniers publics et offrir des services adaptés aux attentes des usagers. La transformation numérique accompagne également les agents via l'écoresponsabilité et le pilotage du changement.
+
+   B. Historique et évolution technologique du SI.
+
+      Dès le début des années mille neuf cent soixante-dix, les administrations fiscales ont mis en place un système informatique centralisé basé sur des technologies Mainframe. Ce socle historique assurait la robustesse de la gestion de l'impôt, du contrôle et de la comptabilité publique.
+
+      Le système d'information a évolué à travers des choix structurants comme l'introduction des téléprocédures au début des années deux mille. Des programmes majeurs tels que Copernic, Helios, Chorus ou l'application PAYSAGE ont marqué cette construction.
+
+      La trajectoire technologique est passée des systèmes propriétaires vers l'utilisation de logiciels libres, de la virtualisation et du Cloud. Le SI intègre désormais des technologies modernes comme le Big Data, l'IA et les architectures API.
+
+      L'orientation actuelle privilégie le principe Cloud First avec l'utilisation de l'offre interministérielle NUBO. La DGFiP s'engage aussi dans une démarche de réduction de la dette technique pour maintenir la performance du parc applicatif.
+
+   C. Organisation des services numériques et des effectifs.
+
+      Le Service des Systèmes d'Information s'articule autour de la Direction des Projets Numériques, du Service SI Production et de sept directions interrégionales des services informatiques. La Délégation à la Transformation Numérique complète cette structure pour accélérer la transformation numérique.
+
+      La DGFiP dispose de plus de cinq mille agents exerçant directement dans les services informatiques, ce qui représente plus du quart des effectifs de l'informatique civile de l'État. Ces ressources sont réparties entre la fabrication, la production, le pilotage et l'assistance.
+
+      L'organisation des effectifs montre une progression constante pour accompagner l'élargissement des missions numériques. Les recrutements ciblent des profils variés pour renforcer la maîtrise interne tout en s'ouvrant à des compétences externes.
+
+      Le budget du SI en deux mille vingt-cinq est réparti entre les projets et applicatifs, le maintien en condition technique, le socle et l'informatique déconcentrée. L'effort se concentre sur la modernisation et la réduction de la dette technologique.
+
+II. PRIORITÉS STRATÉGIQUES ET MISSIONS RÉGALIENNES.
+
+   A. Continuité, sécurité et souveraineté du système.
+
+      La DGFiP place la résilience et la sécurité au cœur de ses engagements pour garantir la continuité des services face aux cybermenaces. Le système d'information doit rester robuste et toujours au rendez-vous pour tenir ses engagements quelles que soient les circonstances.
+
+      La cybersécurité est une priorité absolue pour protéger les données sensibles dans un contexte géopolitique menaçant. En deux mille vingt-trois, le nombre d'attaques contre les systèmes de la DGFiP était de deux mille cinq cent soixante-dix-neuf, un chiffre qui a atteint six mille neuf cent soixante-douze en deux mille vingt-cinq.
+
+      La souveraineté numérique est assurée par une maîtrise interne de l'hébergement et une préférence pour le logiciel libre. La DGFiP utilise notamment l'offre cloud interministériel NUBO pour répondre aux contraintes de sécurité et de souveraineté de l'État.
+
+      La résilience du système est renforcée par l'évaluation du besoin de résilience dès la conception des applications. Un plan de résilience est déjà engagé sur soixante-dix applications priorisées pour anticiper et rétablir rapidement le service en cas de risque majeur.
+
+      La dépendance aux fournisseurs est pilotée pour éviter des risques liés aux lois extraterritoriales. Le cadre d'architecture privilégie les technologies comme Java, Tomcat, Postgresql, Debian ou OpenStack pour réduire la dépendance aux solutions non européennes.
+
+   B. Efficience opérationnelle et valorisation des données.
+
+      La recherche d'efficience passe par l'automatisation des activités pour libérer les agents des tâches répétitives. Les gains d'efficience et d'efficacité constituent désormais un critère de lancement pour les nouveaux projets numériques.
+
+      La valorisation de la donnée est un enjeu crucial pour la qualité du service, la productivité et la décision. La DGFiP s'appuie sur la Plateforme sécurisée de données, la PSD, pour traiter un volume important de données big data.
+
+      L'intelligence artificielle est déployée pour améliorer les missions de la DGFiP, notamment pour le ciblage de la fraude et l'assistance aux agents. L'outil IA Langage clair permet de reformuler des messages complexes pour les rendre plus compréhensibles par les usagers.
+
+      La fiabilisation des données est essentielle pour une utilisation performante de l'IA et du datamining. La DGFiP utilise des équipes dédiées pour garantir la qualité des données, notamment via les centres de Clermont-Ferrand et Montbard.
+
+      L'ouverture des données est favorisée par l'accélération de la trajectoire d'exposition par API. Au total, plus de deux cent quatre-vingts partenaires utilisent les API R2P, FICOBA et Impôt particulier, ce qui représente plus de cent trente-deux millions d'appels.
+
+   C. Modernisation de la gestion publique et du recouvrement.
+
+      La modernisation de la gestion publique vise à simplifier les procédures de la chaîne financière et comptable. Le projet D2C permet la tenue de la comptabilité générale et sa centralisation dans l'application CHORUS.
+
+      La réforme de la facturation électronique est un chantier majeur qui prévoit la généralisation de l'émission et de la réception de factures électroniques dès le un septembre deux mille vingt-six. La DGFiP utilise l'application HELIOS comme pivot pour accompagner le secteur public local et hospitalier.
+
+      Le recouvrement des recettes est modernisé par des projets comme NARA, qui remplace les applications historiques AMD et JAM. Ce projet vise à repenser les processus métier et à renforcer l'efficacité de l'action de l'État.
+
+      La lutte contre la fraude est renforcée par l'utilisation de l'IA et de nouvelles capacités d'échange d'informations. Le projet PILAT déploie des fonctionnalités de suivi et de dématérialisation des circuits pour optimiser le contrôle fiscal.
+
+      La DGFiP accompagne la transition vers de nouveaux modes de paiement avec le Plan Chèques. L'objectif est de diminuer drastiquement le volume de chèques encaissés, qui représentaient trente-trois virgule deux millions d'unités en deux mille vingt-cinq.
+
+III. DOMAINES MÉTIERS ET CARTOGRAPHIE APPLICATIVE.
+
+   A. Gestion de la fiscalité des particuliers et des professionnels.
+
+      Le domaine de la fiscalité des particuliers repose sur un patrimoine informatique dense avec quatre cent quatre-vingt-quinze emplois dédiés et treize mille cinq cent quarante-neuf agents utilisateurs. Il concerne 40M d'usagers et s'appuie sur des applications comme ADONIS pour la consultation du compte fiscal ou TELEIR pour la déclaration des revenus.
+
+      La stratégie numérique vise à moderniser l'offre de services en ligne pour faciliter les démarches et l'accès à l'information. Elle cherche également à sécuriser les processus et les compétences critiques tout en renforçant la lutte contre la fraude déclarative.
+
+      Un enjeu majeur concerne le projet NARA qui doit remplacer les applications historiques AMD et JAM pour le recouvrement des amendes. Ce projet prévoit un premier palier au dernier quadrimestre deux mille vingt-six avec le raccordement au module ACP.
+
+      Le domaine est fortement impacté par la mise en place de la facturation électronique. Les projets comme SME, qui intègre la réforme des règles de franchise TVA, doivent être mis en service à la fin de l'année deux mille vingt-six.
+
+   B. Missions foncières et relation usagers.
+
+      La stratégie pour le domaine foncier vise à enrichir les services en ligne pour faciliter les démarches des usagers. Elle ambitionne également de fiabiliser les bases fiscales utilisées par les collectivités par la dématérialisation.
+
+      Le domaine compte deux cent quatorze emplois dédiés et sept mille neuf cent cinquante-huit agents utilisateurs pour servir 20M d'usagers concernés. Les applications incontournables incluent PATRIM, SUCCESSION ou encore l'outil de simulation CAFEE.
+
+      L'innovation est portée par le projet Foncier Innovant qui vise une cible d'achèvement en deux mille vingt-six. Par ailleurs, l'outil de simulation des droits de succession CAFEE entrera en expérimentation en mars deux mille vingt-six.
+
+      La valorisation des données foncières et cadastrales est une priorité avec une diffusion accrue en open data. L'utilisation d'interfaces techniques comme les API est également encouragée pour favoriser la réutilisation des données.
+
+   C. Gestion des collectivités locales et activités bancaires.
+
+      Ce domaine porte l'activité bancaire de la DGFiP avec dix-sept mille cent soixante-huit agents utilisateurs et cent trente emplois dédiés. Il gère quatre-vingt-un mille sept cent cinquante-cinq comptes DFT pour un encours de quatre-vingt-dix-neuf Mds euros.
+
+      La modernisation d'HELIOS est un axe central pour optimiser les parcours utilisateurs et les contrôles de la dépense. Le projet HELIOS deux prévoit une préfiguration des premiers parcours modernisés pour la fin deux mille vingt-six.
+
+      Le Plan Chèques vise à diminuer drastiquement le volume de chèques encaissés avec un objectif de division par quatre. Ce plan prévoit la fermeture des deux derniers centres de traitement de Rennes au 01/09/2027.
+
+      La stratégie numérique s'appuie sur la valorisation des données via la plateforme sécurisée de données PSD et le recours à l'IA. Le déploiement de la technologie SAS et l'adossement à la plateforme PSD sont prévus pour deux mille vingt-six.
+
+   D. Ressources humaines et retraites de l'État.
+
+      Le domaine des ressources humaines mobilise quatre-vingt-quinze mille agents et trente-deux mille usagers avec quatre-vingt-quatre emplois dédiés. La stratégie vise à achever la modernisation de l'écosystème informatique autour d'une solution unique par domaine métier.
+
+      L'application CAMELIA permet la gestion dématérialisée des inscriptions aux concours pour les agents et les usagers. Le projet ADEL pour la gestion des nouveaux recrutés prévoit une version PMV début deux mille vingt-sept.
+
+      Le service des retraites de l'État dispose de cent quarante-quatre emplois dédiés pour 4,4M d'usagers concernés. Il doit répondre aux réformes successives en faisant évoluer le système d'information existant pour améliorer la qualité de service.
+
+      La stratégie du SRE cherche à sécuriser la chaîne de traitement de l'enregistrement des droits jusqu'au paiement des pensions. Elle s'appuie sur la mutualisation du SI paiement avec la Caisse des dépôts.
+
+IV. PRINCIPES DE FABRICATION ET DE MAÎTRISE DES RISQUES.
+
+   A. Conception centrée sur l'utilisateur et accessibilité.
+
+      La DGFiP positionne l'utilisateur comme un acteur clé du système d'information et non comme un simple consommateur. Les utilisateurs sont associés à la fabrication via une démarche UX complète incluant des maquettages et des évaluations de retours.
+
+      La démarche UX se décline en cinq étapes allant de la compréhension des besoins par des personas à l'instauration d'une culture UX au sein de l'administration. L'objectif est de structurer l'expérience par des story maps et des scénarios d'usage.
+
+      L'accessibilité est une obligation légale issue de la loi du onze février deux mille cinq pour l'égalité des droits et des chances. La DGFiP respecte le référentiel général d'amélioration de l'accessibilité, le RGAA, tant pour les usagers que pour les agents.
+
+      Pour garantir cette conformité, l'outil DSFR Builder est mis à disposition des équipes pour intégrer nativement l'accessibilité des composants. Les marchés publics incluent également des clauses nécessaires pour respecter ces normes.
+
+   B. Réduction de la dette technique et transition vers le cloud.
+
+      La dette technique correspond à l'accumulation de retards ou de limitations dans les composants technologiques et applicatifs. La DGFiP a mis en place une gouvernance dédiée pour assurer un pilotage efficace des chantiers de mise en conformité.
+
+      Le taux de conformité à la cible technologique est passé de trente et un pour cent en deux mille vingt et un à cinquante-deux virgule deux pour cent fin deux mille vingt-cinq, avec un objectif de soixante-dix-huit pour cent fin deux mille vingt-sept. Les enjeux immédiats ciblent la sortie des systèmes GCOS et le maintien de la filière x86.
+
+      L'orientation par défaut est le Cloud First pour tout nouveau projet ou refonte substantielle d'architecture. La DGFiP opère NUBO, un cloud interne dédié aux administrations de l'État, qui repose sur des logiciels libres.
+
+      Le nombre d'applications basculées sur le cloud est de vingt-trois virgule six pour cent en deux mille vingt-cinq, avec une cible de trente pour cent pour deux mille vingt-sept. Le déploiement du service de contenérisation Kubo vient renforcer cette offre de service.
+
+      Le mode d'organisation DevOps est retenu pour les applications rejoignant le cloud afin de favoriser la collaboration entre développeurs et exploitants. Des équipes dédiées, les CentreOps, sont implantées dans le réseau local des DISI.
+
+   C. Gouvernance, pilotage des projets et gestion des portefeuilles.
+
+      La gouvernance du système d'information est organisée, couvrante et subsidiaire pour diriger et contrôler l'activité. Elle s'articule autour de plusieurs niveaux de réunions pour faciliter les prises de décision stratégiques et opérationnelles.
+
+      Le pilotage des portefeuilles est assuré par des directeurs de portefeuilles qui portent la stratégie numérique de leur domaine fonctionnel. La DGFiP renforce le métier de maîtrise d'ouvrage pour favoriser les synergies entre les acteurs.
+
+      Les grands projets font l'objet d'un cadrage à trois cent soixante degrés incluant le périmètre fonctionnel, technique et le chiffrage financier via la méthode MAREVA. Un directeur de projet transverse est systématiquement nommé pour ces initiatives à forts enjeux.
+
+      La fabrication est réalisée en mode projet par des équipes de maîtrise d'ouvrage et de maîtrise d'œuvre. Cette organisation permet de distinguer clairement la conception, la réalisation et la gestion des opérations.
+
+      Le contrôle interne est assuré par une équipe dédiée au sein du SSI et par des structures de contrôle de gestion. Des audits réguliers sont également menés par la mission Risque et Audit de la DGFiP.
+
+   D. Maîtrise de la cybersécurité et de la résilience.
+
+      La cybersécurité est une priorité pour protéger les données sensibles dans un contexte géopolitique menaçant. Le nombre d'attaques contre les systèmes de la DGFiP est passé de deux mille cinq cent soixante-dix-neuf en deux mille vingt-trois à six mille neuf cent soixante-douze en deux mille vingt-cinq.
+
+      La sécurité est intégrée dès la conception des applications dans le cadre d'une démarche d'homologation appelée CAI. La DGFiP maintient l'exemplarité de ses dispositifs en respectant le Référentiel Général de Sécurité, le RGS.
+
+      La résilience est la capacité du système à anticiper, résister et rétablir rapidement le service face à un risque majeur. Un plan de résilience est déjà engagé sur soixante-dix applications priorisées.
+
+      L'hébergement est maîtrisé en interne pour conserver la sécurité physique des données et le respect des normes. L'utilisation de solutions SaaS ou d'hébergement externe nécessite une dérogation instruite en Comité d'architecture.
+
+      La DGFiP s'appuie sur une équipe dédiée à la résilience au sein du SSI pour coordonner les plans de secours. Les nouvelles applications critiques utilisent l'architecture de Nubo répartie sur deux sites physiques distincts.
+
+V. INNOVATION ET STRATÉGIE D'INTELLIGENCE ARTIFICIELLE.
+
+   A. Déploiement de l'IA générative et des assistants IA.
+
+      La DGFiP déploie une stratégie d'IA qui s'appuie sur l'utilisation de l'IA générative pour répondre à des besoins de productivité et de qualité.
+
+      Un outil de langage clair utilisant l'IA générative permet de reformuler les écrits complexes pour les rendre plus compréhensibles par les usagers.
+
+      L'expérimentation de cet outil a permis de valider son efficacité avec un taux d'erreurs majeures ne dépassant pas un pour cent.
+
+      La généralisation de cet assistant IA auprès de trois mille agents est prévue au deuxième trimestre deux mille vingt-six.
+
+      L'objectif est de mettre à disposition un assistant IA pour tous les agents afin de faciliter les tâches bureautiques comme la rédaction ou la synthèse.
+
+      L'innovation se poursuit avec des projets comme LexIA qui teste les opportunités de l'intelligence artificielle pour assister les agents dans leurs missions.
+
+   B. Infrastructure dédiée et architecture de l'IA.
+
+      La DGFiP privilégie la souveraineté en déployant des serveurs dédiés et équipés d'une puissance de calcul adaptée dans ses propres centres de données.
+
+      L'architecture de l'IA est structurée en trois couches distinctes pour garantir la maîtrise et la flexibilité du système.
+
+      La première couche propose des modèles en tant que service via des API, incluant des modèles open source déployés en interne ou en interministériel.
+
+      La couche intermédiaire fournit des fonctionnalités avancées telles que la génération à enrichissement contextuel ou la catégorisation de messages.
+
+      La couche de présentation assure l'intégration de l'IA dans l'environnement de travail numérique des agents et les interfaces pour les usagers.
+
+      La DGFiP participe également à la mutualisation de la puissance de calcul au niveau interministériel via l'offre de service GPU en interne.
+
+   C. Accompagnement au changement et formation des agents.
+
+      Un plan d'accompagnement au changement est déployé pour permettre aux agents de comprendre les enjeux et les risques de l'intelligence artificielle.
+
+      La stratégie pédagogique progresse par étapes allant de l'éveil et la sensibilisation jusqu'à la formation approfondie et la transformation.
+
+      Les actions de sensibilisation incluent notamment des initiations aux techniques de prompting pour une utilisation efficace des modèles.
+
+      La formation vise à développer des compétences spécifiques comme la conduite de projet IA ou le prompting engineering.
+
+      La DGFiP s'appuie sur un réseau de référents pour accompagner la montée en compétence et assurer la maîtrise des nouveaux usages.
+
+      L'objectif final est de garantir une utilisation optimale et de qualité tout en maîtrisant l'impact environnemental de ces technologies.
+
+VI. FORCES INTERNES ET ÉCOSYSTÈME NUMÉRIQUE.
+
+   A. Valorisation des compétences et maîtrise interne.
+
+      La DGFiP s'appuie sur une force interne de plus de cinq mille agents exerçant directement leurs missions dans les services informatiques. Ce volume représente plus du quart des effectifs de l'informatique civile de l'État.
+
+      Le socle de compétences internes est reconnu sur les plans techniques et fonctionnels, allant de l'architecture à l'administration de bases de données. Cette maîtrise garantit la robustesse du système d'information et la souveraineté des missions.
+
+      L'organisation mise sur un équilibre entre les ressources internes et externes pour maintenir la maîtrise de l'environnement technique. Les recrutements s'appuient sur des profils internes pour conserver le savoir-faire tout en s'ouvrant à des profils externes.
+
+      La formation est un levier majeur avec des parcours dédiés pour les métiers de la donnée et de l'intelligence artificielle. Des dispositifs comme l'ENFiP Toulouse assurent la formation initiale des agents.
+
+      Le métier de maîtrise d'ouvrage est renforcé pour accompagner l'évolution du système et préparer le renouvellement des cadres. La DGFiP cherche également à identifier et valoriser les compétences critiques.
+
+   B. Contribution des acteurs locaux et de la fabrique numérique.
+
+      Le système d'information est complété par des applications conçues en dehors du SSI par des initiatives locales ou des intrapreneurs. Ces outils répondent à des besoins numériques non couverts et démontrent une capacité d'appropriation collective.
+
+      La DTNum anime la transformation numérique à travers la Fabrique numérique qui offre un cadre structuré pour les projets innovants. Elle soutient également des équipes dédiées comme openLab pour accompagner les porteurs de projets.
+
+      Les logiciels d'initiative locale sont officiellement reconnus et ont vocation à être recensés pour être progressivement intégrés au SI. Ils ne concurrencent pas les systèmes centralisés mais viennent les compléter.
+
+      Le réseau déconcentré joue un rôle actif avec sept DISI qui pilotent trente-cinq ESI répartis sur l'ensemble du territoire. Ces établissements assurent l'exploitation, l'assistance et les métiers industriels comme l'éditique.
+
+      Une communauté de fabricants logiciels est encouragée pour favoriser la mutualisation des efforts. La DGFiP prévoit notamment la mise en place d'un COPIL regroupant ces acteurs.
+
+   C. Ouverture interministérielle et écoresponsabilité.
+
+      La DGFiP est un contributeur net de l'écosystème interministériel en proposant des services comme le cloud NUBO ou le service d'impression ImprimFIP. Elle participe activement à la gouvernance numérique de l'État via la DINUM.
+
+      L'ouverture des données est une priorité avec l'utilisation d'API pour favoriser la réutilisation des informations en interne et en externe. Plus de deux cent quatre-vingts partenaires utilisent actuellement les trois principales API métier.
+
+      La politique écoresponsable s'inscrit dans la trajectoire de la circulaire 6425-SG pour réduire l'empreinte carbone du numérique. Elle passe par l'allongement de la durée de vie des matériels et la sobriété des usages.
+
+      L'organisation s'appuie sur la mission EcoFip et ses référents pour assurer le suivi du bilan des émissions de gaz à effet de serre. La DGFiP évalue également l'impact environnemental de l'intelligence artificielle.
+
+      Le projet BANKFIP constitue une première implémentation du Référentiel Général d'Éco-conception de Services Numériques. Ce projet est développé dans une démarche entièrement écoresponsable sur le cloud NUBO.
+
+VII. INDICATEURS DE PERFORMANCE ET STATISTIQUES CLÉS.
+
+   A. Ressources et patrimoine numérique.
+
+      Le patrimoine applicatif de la DGFiP comprend six cent cinquante et un produits numériques en production et cent trente-cinq produits en construction.
+
+      Le système d'information affiche un taux d'applications hébergées sur le cloud de vingt-trois virgule six pour cent.
+
+      L'activité des services repose sur un volume de deux cent cinq M d'appels mensuels d'API exposées.
+
+      Les ressources humaines du SI comptent cinq mille quatre-vingt-un agents informatiques.
+
+      Le cahier statistique répartit les métiers du SI entre le pilotage et les missions techniques transverses, la production, la fabrication et l'assistance.
+
+      La capacité de stockage déployée hors NUBO s'élève à vingt-cinq mille cent trente To et le parc gère quatre-vingt-treize mille quatre cent dix-sept terminaux.
+
+   B. Activité et accès aux services numériques.
+
+      Le volume de télédéclarations des particuliers atteint trente et un virgule deux M avec une part de trois pour cent réalisée sur mobile.
+
+      Les paiements dématérialisés représentent trente M d'opérations et les échanges par messagerie sécurisée totalisent deux virgule huit M de mails reçus.
+
+      Le site impots.gouv.fr enregistre trois cent quarante virgule un M de visites cumulées.
+
+      L'accès aux services est marqué par trente-quatre millions d'authentifications via FranceConnect.
+
+   C. Performance opérationnelle et conformité réglementaire.
+
+      La disponibilité des services pour les agents est de quatre-vingt-dix-huit virgule quarante-deux pour cent tandis que celle pour les usagers est de quatre-vingt-dix-huit virgule quatre-vingt-un pour cent.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre la mission de la DTNum qui porte la transformation numérique avec celle du SSI qui gère les systèmes d'information.
+
+      La distinction entre la maîtrise d'ouvrage MOA et la maîtrise d'œuvre MOE est cruciale car la DGFiP cherche à renforcer la première pour mieux piloter les projets.
+
+      L'utilisation de l'IA ne change pas les missions de la DGFiP mais sert de moyen pour les accomplir plus vite et mieux.
+
+      Le passage vers le cloud ne signifie pas l'abandon des infrastructures internes mais s'inscrit dans une démarche Cloud First avec l'offre NUBO.
+
+      La méthode agile n'est pas la norme par défaut pour tous les projets car le Cycle en V reste la méthode majoritaire adaptée au temps long.
+
+      L'intelligence artificielle générative est une composante de la stratégie IA mais elle se distingue de l'apprentissage machine ou profond.
+
+EXEMPLES CITÉS.
+
+      Le projet NARA vise à remplacer les applications historiques AMD et JAM pour moderniser le recouvrement des amendes.
+
+      L'application HELIOS est le pivot de la stratégie pour la facturation électronique dans le secteur public local et hospitalier dès le premier septembre deux mille vingt-six.
+
+      La plateforme sécurisée de données PSD permet de traiter un volume important de données pour le datamining et l'IA.
+
+      Le taux de disponibilité des services numériques est de quatre-vingt-dix-huit virgule quarante-deux pour cent pour les agents et de quatre-vingt-dix-huit virgule quatre-vingt-un pour cent pour les usagers.
+
+      L'outil Langage clair utilise l'IA générative pour reformuler les messages complexes et est généralisé au deuxième trimestre deux mille vingt-six auprès de trois mille agents.

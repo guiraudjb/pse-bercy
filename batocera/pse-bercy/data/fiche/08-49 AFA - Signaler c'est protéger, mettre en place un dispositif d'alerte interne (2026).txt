@@ -1,0 +1,267 @@
+GUIDE PRATIQUE POUR LA MISE EN PLACE D'UN DISPOSITIF D'ALERTE INTERNE ET LA CONSTRUCTION D'UNE CULTURE DE L'ALERTE ÉTHIQUE.
+
+LEXIQUE COMPLET.
+
+      L'AFA désigne l'Agence française anticorruption, l'organisme qui a publié ce guide pratique en juillet deux mille vingt-six.
+
+      La loi Sapin II désigne la loi n°2016-1691 du neuf décembre deux mille seize relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique.
+
+      L'alerte éthique désigne l'alerte instituée par la loi Sapin II qui couvre tout crime ou délit, toute violation grave du droit et toute menace grave pour l'intérêt général.
+
+      L'atteinte à la probité désigne des faits tels que la corruption, le trafic d'influence, la prise illégale d'intérêts, le favoritisme, la concussion ou le détournement de fonds publics.
+
+      Le lanceur d'alerte désigne une personne qui signale de bonne foi des faits graves dont elle a eu connaissance dans le cadre de ses activités professionnelles.
+
+      L'AERS désigne une autorité externe de recueil des signalements vers laquelle un lanceur d'alerte peut s'adresser directement depuis deux mille vingt-deux.
+
+      Le dispositif d'alerte interne désigne le système de recueil et de traitement des signalements obligatoire pour les personnes morales de droit public et de droit privé de plus de cinquante salariés.
+
+      Le RGPD désigne le règlement relatif à la protection des données personnelles que les organisations doivent respecter lors du traitement des alertes.
+
+      Le CSE désigne une instance de dialogue social qui doit être consultée lors de l'adoption de la procédure interne de signalement.
+
+      Le seuil de l'article dix-sept désigne l'obligation pour les entreprises dépassant cinq cents salariés et cent millions d'euros de chiffre d'affaires de mettre en œuvre un dispositif d'alerte spécifique en matière d'atteintes à la probité.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET ENJEUX DU DISPOSITIF D'ALERTE.
+
+   A. Définition et rôle de l'alerte éthique.
+
+      Le dispositif d'alerte interne est un outil permettant de porter à la connaissance d'une entité des faits graves qui pourraient autrement rester ignorés.
+
+      Cette démarche vise à permettre la prise de mesures de remédiation rapides et adéquates pour protéger l'organisation et l'intérêt général.
+
+      Par alerte éthique, le guide désigne le signalement institué par la loi Sapin II couvrant tout crime, délit, violation grave du droit ou menace pour l'intérêt général.
+
+      Le dispositif se concentre particulièrement sur les atteintes à la probité comme la corruption, le trafic d'influence, la prise illégale d'intérêts, le favoritisme, la concussion ou le détournement de fonds publics.
+
+      Le signalement est un levier essentiel pour lutter contre ces atteintes dont le caractère occulte nécessite une détection par la parole des agents.
+
+   B. Évolution du cadre juridique depuis deux mille vingt-deux.
+
+      La France dispose d'un cadre juridique solide renforcé par la loi du vingt et un mars deux mille vingt-deux et son décret d'application du trois octobre deux mille vingt-deux.
+
+      Depuis deux mille vingt-deux, les lanceurs d'alerte bénéficient d'une liberté accrue dans le choix de leur canal de signalement.
+
+      Ils peuvent désormais choisir de s'adresser soit à leur organisation, soit directement à l'une des quarante-deux autorités externes désignées par les pouvoirs publics.
+
+      L'article dix-sept de la loi Sapin II impose spécifiquement aux entreprises dépassant cinq cents salariés et cent millions d'euros de chiffre d'affaires de mettre en œuvre un dispositif d'alerte dédié à la probité.
+
+      L'article huit de la même loi impose la création d'un dispositif de recueil et de traitement des signalements pour toutes les personnes morales de droit public ou privé de plus de cinquante salariés ou agents.
+
+   C. Déconstruction des idées reçues et freins au signalement.
+
+      Contrairement à l'idée que les alertes créent des problèmes, elles ne font que révéler des dysfonctionnements déjà existants au sein de l'organisation.
+
+      L'utilisation d'une simple boîte mail est insuffisante car un dispositif efficace nécessite une véritable procédure, une gouvernance et des garanties de confidentialité.
+
+      L'absence de signalements ne signifie pas qu'une entité n'est pas concernée, car les employés signalent rarement leurs préoccupations même face à des menaces pour l'intérêt public.
+
+      Encourager les alertes ne déstabilise pas la hiérarchie mais lui permet au contraire d'exercer son rôle de contrôle interne et de gérer les risques avant qu'ils ne s'aggravent.
+
+      Les principaux freins identifiés sont la peur des représailles, le manque de confiance dans le traitement de l'alerte, la crainte d'être stigmatisé ou le sentiment que rien ne changera.
+
+II. CHAMP D'APPLICATION ET ACTEURS CONCERNÉS.
+
+   A. Entités obligées et modalités de mutualisation.
+
+      L'article huit de la loi Sapin II impose la création d'un dispositif de recueil et de traitement des signalements pour toutes les personnes morales de droit public et de droit privé de plus de cinquante salariés ou agents.
+
+      Ce dispositif de portée générale doit couvrir tout crime ou délit, toute violation grave et manifeste du droit ainsi que toute menace pour l'intérêt général.
+
+      L'article dix-sept de la loi Sapin II précise que les entreprises dépassant un seuil de cinq cents salariés et cent millions d'euros de chiffre d'affaires ont l'obligation de mettre en œuvre un dispositif d'alerte spécifique en matière d'atteintes à la probité.
+
+      Les structures de moins de deux cent cinquante salariés ont la possibilité de mutualiser leur dispositif de recueil avec d'autres entités de taille équivalente.
+
+      En deçà de cinquante agents ou salariés, le dispositif d'alerte n'est pas obligatoire mais il demeure possible de l'instaurer, notamment en le mutualisant.
+
+   B. Profil des personnes susceptibles de signaler.
+
+      La loi définit les personnes qui peuvent utiliser le dispositif d'alerte interne comme étant les employés ou agents publics qui travaillent pour l'organisation.
+
+      Le champ d'application inclut également les collaborateurs extérieurs et occasionnels tels que les intérimaires, les stagiaires, les sous-traitants ou les prestataires.
+
+      Les anciens membres du personnel ainsi que les personnes dont la relation professionnelle avec l'organisation a pris fin sont également autorisés à signaler.
+
+      Les candidats à un emploi peuvent utiliser le dispositif si les faits ont été découverts lors d'un processus de recrutement.
+
+      Certaines organisations choisissent volontairement d'ouvrir leur dispositif à des tiers comme les usagers du service public, les clients ou les partenaires.
+
+   C. Nature des faits et atteintes à la probité visées.
+
+      Le dispositif d'alerte interne recueille les signalements portant sur tout crime ou délit, toute violation grave et manifeste d'un engagement international, d'une loi ou d'un règlement.
+
+      Il couvre également toute menace ou préjudice grave pour l'intérêt général ainsi que toute tentative de dissimulation d'une telle violation.
+
+      Le guide met l'accent sur les atteintes à la probité qui incluent la corruption, le trafic d'influence, la prise illégale d'intérêts, la concussion, le favoritisme et le détournement de fonds publics.
+
+      Ne relèvent pas du dispositif les conflits interpersonnels, les difficultés managériales courantes, les réclamations individuelles sur la rémunération ou la notation, ainsi que les opinions générales sur la stratégie.
+
+      Si un signalement concerne des faits de harcèlement, de discrimination ou de violences, le référent doit orienter l'auteur vers le dispositif ou l'interlocuteur compétent sans que cela ne lui soit reproché.
+
+III. ORGANISATION ET STRUCTURATION DU RECUEIL DES ALERTES.
+
+   A. Désignation des acteurs et choix du référent.
+
+      La première décision consiste à définir qui reçoit et traite les alertes en s'assurant que les personnes ou services désignés disposent de la compétence, de l'autorité et des moyens suffisants.
+
+      Le canal de réception peut être confié en interne à une personne ou un service, ou être géré pour le compte de l'entité en externe par un tiers.
+
+      Un référent ou service interne offre une meilleure proximité avec les agents et une connaissance du contexte organisationnel, tandis qu'un service externe apporte des garanties d'indépendance plus visibles.
+
+      Les deux modalités peuvent être combinées dans les grandes organisations à condition de prévoir une articulation claire pour ne pas créer de confusion ou de dissuasion.
+
+      Pour renforcer la confiance, les personnes désignées doivent présenter trois qualités essentielles que sont l'indépendance, la discrétion et la compétence.
+
+      Leur rôle, leurs missions et leurs moyens doivent être formalisés par une note de service, une décision interne ou une charte.
+
+   B. Modèles de dispositifs centralisés ou déconcentrés.
+
+      Un dispositif centralisé, commun à l'ensemble des entités d'un même groupe ou d'une même administration, assure un traitement plus homogène et permet une mutualisation des compétences.
+
+      Ce modèle inspire davantage confiance aux agents car il paraît moins exposé aux pressions de la hiérarchie locale et facilite le suivi statistique.
+
+      Un dispositif déconcentré ou local peut être mieux connu des agents de proximité et plus réactif aux spécificités du terrain.
+
+      Toutefois, le modèle déconcentré peut souffrir d'un manque de moyens ou d'un risque plus élevé de manque d'indépendance perçue si les faits concernent la hiérarchie directe.
+
+      Dans les grandes organisations multi sites ou les groupes multinationaux, un dispositif central peut fixer le cadre commun pendant que des référents locaux assurent la proximité.
+
+   C. Sécurisation des canaux de réception et accessibilité.
+
+      Un bon canal de réception doit être aisément accessible, clair et sécurisé, comme une plateforme numérique dédiée, une adresse électronique spécifique ou une ligne téléphonique dédiée.
+
+      L'entité peut également proposer un entretien physique ou téléphonique avec le référent pour les personnes peu à l'aise à l'écrit.
+
+      La possibilité de réaliser un signalement anonyme doit être précisée, car l'anonymat se met en œuvre techniquement via des outils comme une messagerie intégrée.
+
+      Le dispositif doit être réellement accessible à tous, notamment pour les agents confrontés à des barrières linguistiques, un handicap ou un accès limité aux outils numériques.
+
+      Dans les organisations multinationales, les modalités de signalement doivent être traduites dans toutes les langues parlées au sein de l'organisation.
+
+      Si le dispositif est accessible via une page internet, il est nécessaire de prévoir des moyens complémentaires comme l'affichage ou un numéro d'appel confidentiel.
+
+IV. PROCÉDURE DE TRAITEMENT ET GESTION DES SIGNALEMENTS.
+
+   A. Rédaction et diffusion de la procédure interne.
+
+      La procédure interne constitue le mode d'emploi officiel du dispositif et doit être définie conformément au décret du trois octobre deux mille vingt-deux.
+
+      Son adoption suppose dans de nombreuses organisations une consultation préalable des instances de dialogue social comme le CSE ou le comité social.
+
+      Le document doit être clair et aisément accessible via des supports tels que l'intranet, le livret d'accueil ou l'affichage.
+
+      Elle doit impérativement préciser l'objet, le champ d'application, les canaux de signalement, les étapes de traitement, les garanties de protection et l'articulation avec les autorités externes.
+
+   B. Délais impératifs et réflexes de réception.
+
+      Dès la réception d'un signalement, l'organisation doit obligatoirement accuser réception auprès de l'auteur dans un délai de sept jours ouvrés.
+
+      L'auteur du signalement doit être informé des suites données à sa démarche dans un délai n'excédant pas trois mois à compter de l'accusé de réception.
+
+      En cas de signalement oral, il convient de proposer un rendez-vous dans les vingt jours ouvrés si l'auteur en fait la demande.
+
+      Le premier réflexe consiste à évaluer la recevabilité des faits pour vérifier s'ils entrent dans le champ du dispositif ou s'il faut orienter l'auteur vers un interlocuteur compétent.
+
+      Il est crucial de ne pas diffuser l'information ni l'identité du signalant au-delà des personnes strictement autorisées à en connaître.
+
+   C. Méthodologie des investigations et traçabilité.
+
+      Les investigations doivent être menées de manière objective et traçable afin de vérifier l'exactitude des allégations par la consultation de documents ou l'audition de personnes.
+
+      L'entité peut décider de recourir à une enquête interne anticorruption ou à des ressources externes pour garantir l'indépendance des enquêteurs vis-à-vis des personnes mises en cause.
+
+      Il est indispensable de conserver une trace écrite des étapes clés, comme les synthèses d'audition ou les rapports de conclusion, pour démontrer la diligence de l'organisation.
+
+      La méthodologie doit intégrer la préservation des preuves et la protection des personnes par des mesures telles que la modification temporaire d'affectation ou la suspension d'accès.
+
+V. PROTECTION DES PERSONNES ET RESPECT DES DROITS.
+
+   A. Garanties et protection contre les représailles.
+
+      La loi Sapin II garantit que toute personne signalant de bonne foi des faits graves sans en tirer de bénéfice financier direct doit être protégée contre les représailles. Cette protection est effective dès le dépôt du signalement et se poursuit durant tout son traitement ainsi qu'après une éventuelle divulgation publique.
+
+      Les représailles interdites incluent notamment la rétrogradation, le licenciement, l'éviction injustifiée, les menaces, le harcèlement ou encore des évaluations professionnelles défavorables sans motif objectif.
+
+      La protection s'applique même si les faits signalés ne sont pas confirmés, à condition que la personne disposait de motifs raisonnables de croire à leur réalité. Les atteintes à la réputation ou aux perspectives de carrière liées au signalement sont également prohibées.
+
+      En cas de représailles avérées, la charge de la preuve est inversée pour protéger l'auteur. Les mesures de protection peuvent inclure des modifications temporaires d'affectation ou une suspension d'accès, dans le respect du droit applicable.
+
+   B. Protection de l'auteur et des témoins.
+
+      Le dispositif doit protéger l'auteur du signalement contre le risque d'identification, même en l'absence de divulgation intentionnelle. Le référent doit calibrer avec soin le cercle des personnes informées pour éviter que l'identité ne soit déduite du contenu ou des investigations.
+
+      Il est crucial de prévenir le risque de pression de la part des collègues ou de la hiérarchie directe. L'organisation peut envisager des mesures de soutien psychologique ou une assistance juridique pour accompagner le lanceur d'alerte.
+
+      La loi prévoit que les personnes qui soutiennent l'auteur du signalement, appelées facilitateurs, bénéficient des mêmes protections. Cela garantit un environnement sécurisé pour l'ensemble des acteurs impliqués dans la remontée d'information.
+
+      Les témoins ou victimes mentionnés dans les signalements doivent également faire l'objet d'une attention particulière. Leur identité doit rester confidentielle pour les protéger contre d'éventuelles pressions et ils doivent être informés des suites données.
+
+      Pour éviter le sentiment de silence institutionnel, l'auteur doit être tenu informé de l'avancement du traitement dans les limites de la confidentialité. Un suivi de sa situation professionnelle est conseillé pour s'assurer qu'aucune mesure de représailles ne survient dans le temps.
+
+   C. Droits des personnes mises en cause et gestion des données RGPD.
+
+      Le dispositif doit respecter la présomption d'innocence et la confidentialité de l'identité des personnes mises en cause. Ces dernières doivent être informées de l'existence d'un signalement à un stade approprié afin de pouvoir faire valoir leurs observations.
+
+      Les informations concernant les personnes visées ne doivent pas être diffusées au-delà des personnes autorisées et ne doivent pas être conservées plus longtemps que nécessaire. Le respect des règles du RGPD est impératif, notamment en lien avec le délégué à la protection des données.
+
+      Concernant la conservation des données, les informations relatives aux alertes hors champ du dispositif doivent être détruites sans délai. Pour les alertes sans suite après vérification, la destruction intervient dans les deux mois suivant la clôture.
+
+      Les données relatives aux alertes ayant donné lieu à une procédure disciplinaire ou contentieuse sont conservées jusqu'à l'issue de la procédure ou l'expiration des délais de prescription. Le dispositif doit être inscrit au registre des activités de traitement selon l'article trente du RGPD.
+
+      La destruction des données personnelles n'implique pas la destruction des alertes elles-mêmes. Les acteurs sont invités à conserver les alertes en les anonymisant pour assurer la traçabilité, le bon fonctionnement du dispositif et nourrir les cartographies des risques de corruption.
+
+VI. PÉRENNISATION ET CULTURE DE L'ALERTE.
+
+   A. Stratégies de communication et de formation.
+
+      Le dispositif d'alerte doit être encouragé par la hiérarchie et rendu visible par divers moyens comme l'affichage physique, l'intranet ou la charte éthique.
+
+      La communication doit intégrer le dispositif lors du parcours d'accueil des nouveaux arrivants et peut être rappelée lors des évaluations professionnelles annuelles.
+
+      Il est essentiel de diffuser deux messages clés indiquant que signaler est un acte de responsabilité et non une dénonciation, et que l'auteur est protégé s'il agit de bonne foi.
+
+      La formation doit prioritairement porter sur la reconnaissance des faits susceptibles de constituer des atteintes à la probité ou des violations du code de conduite.
+
+   B. Évaluation et amélioration continue du dispositif.
+
+      L'organisation doit proposer un bilan annuel du dispositif incluant le nombre de saisines et les suites données de manière anonymisée pour démontrer son utilité.
+
+      Il convient de recueillir les retours des personnes ayant utilisé le dispositif afin d'identifier les points difficiles et d'améliorer le parcours de signalement.
+
+      La procédure interne doit être revue régulièrement pour rester en phase avec les évolutions légales et les pratiques de l'organisation.
+
+      Les personnes chargées de traiter les alertes doivent disposer de compétences et de moyens suffisants, ce qui nécessite une actualisation régulière de leur formation.
+
+   C. Outils pratiques et modèles de conformité.
+
+      Le dispositif s'appuie sur des outils comme le logigramme de traitement d'une alerte qui guide de la réception à la clôture et l'archivage.
+
+      Un modèle d'accusé de réception doit être utilisé pour confirmer la réception sous sept jours ouvrés en rappelant les règles de confidentialité.
+
+      Le mémorandum de conformité minimale liste les obligations légales telles que la consultation des instances de dialogue social et le respect des durées de conservation RGPD.
+
+      Les bonnes pratiques incluent la mise en place de mesures anti-représailles explicites et la proposition de formations régulières sur la reconnaissance des atteintes à la probité.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre une alerte éthique avec un simple conflit interpersonnel ou une réclamation individuelle sur la rémunération. Ces éléments relèvent des canaux RH classiques et non du dispositif prévu par la loi Sapin II.
+
+      Une erreur courante consiste à penser qu'une boîte mail suffit pour constituer un dispositif d'alerte. Un système efficace nécessite une véritable gouvernance, des garanties de confidentialité et un engagement de la direction.
+
+      Il est important de nuancer l'idée que l'absence de signalement prouve l'absence de problèmes. Le manque d'alertes peut simplement traduire un manque de confiance ou une méconnaissance des procédures par les agents.
+
+      La protection du lanceur d'alerte s'applique même si les faits signalés ne sont pas confirmés par la suite. La condition essentielle est que la personne ait eu des motifs raisonnables de croire à la réalité des faits.
+
+      Le dispositif ne doit pas être perçu comme une dénonciation mais comme un acte de responsabilité collective. Le rôle de l'auteur s'arrête au signalement et il n'a pas à mener l'enquête lui-même.
+
+EXEMPLES CITÉS.
+
+      Les entreprises dépassant le seuil de cinq cents salariés et cent millions d'euros de chiffre d'affaires ont l'obligation légale de mettre en place un dispositif spécifique pour les atteintes à la probité.
+
+      Le guide mentionne des atteintes précises comme la corruption, le trafic d'influence, la prise illégale d'intérêts, le favoritisme, la concussion et le détournement de fonds publics.
+
+      Concernant les délais de traitement, l'organisation doit accuser réception du signalement dans les sept jours ouvrés. Elle doit ensuite informer l'auteur des suites données dans un délai maximum de trois mois.
+
+      Une consultation publique européenne portant sur plus de cinq mille quatre cents individus et cent quatre-vingts organisations a montré que les employés signalent rarement leurs préoccupations.

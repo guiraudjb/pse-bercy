@@ -247,5 +247,69 @@
    "pages": 135,
    "taille": 2731471
   }
+ ],
+ "04-41 DGFiP - Schéma directeur du numérique 2026, version du 16 juin 2026": [
+  {
+   "fichier": "source/sdnum-2026.pdf",
+   "titre": "DGFiP - Schéma directeur du numérique 2026 (version du 16 juin 2026)",
+   "pages": 141,
+   "taille": 3731512,
+   "url": "https://www.economie.gouv.fr/files/files/directions_services/dgfip/Rapport/schema_dir_num/sdnum.pdf"
+  }
+ ],
+ "08-47 Douane - Bilan annuel 2025 de la douane française": [
+  {
+   "fichier": "source/douane-bilan-2025.pdf",
+   "titre": "Douane française - Bilan annuel 2025 (19 février 2026)",
+   "pages": 29,
+   "taille": 35087474,
+   "url": "https://www.douane.gouv.fr/sites/default/files/2026-02/19/Bilan_Douane_2025.pdf"
+  },
+  {
+   "fichier": "source/douane-cp-2025.pdf",
+   "titre": "Ministère de l'Action et des Comptes publics - Communiqué, résultats 2025 de la douane française (19 février 2026)",
+   "pages": 4,
+   "taille": 98451,
+   "url": "https://www.douane.gouv.fr/sites/default/files/2026-02/19/CP-Amelie-de-Montchalin-presente-les-resultats-Douane-francaise-2025.pdf"
+  }
+ ],
+ "08-48 AFA et DAE - Maîtriser le risque de corruption dans le cycle de l'achat public (2026)": [
+  {
+   "fichier": "source/afa-dae-achat-public.pdf",
+   "titre": "AFA et DAE - Guide de l'achat public, maîtriser le risque de corruption dans le cycle de l'achat public (édition 2026)",
+   "pages": 104,
+   "taille": 2990983,
+   "url": "https://www.agence-francaise-anticorruption.gouv.fr/files/files/Acteurs%20publics/Guides/guide%20achat%20public/Guide%20pr%C3%A9vention%20de%20la%20corruption%20Achat%20public%20AFA%20DAE.pdf"
+  },
+  {
+   "fichier": "source/web-dae-sia-feuille-de-route.pdf",
+   "titre": "DAE - Système d'information des achats de l'État, une feuille de route 2026-2027 ambitieuse (16 février 2026, page web)",
+   "pages": 1,
+   "taille": 28602,
+   "url": "https://www.economie.gouv.fr/dae/systeme-dinformation-des-achats-de-letat-une-feuille-de-route-2026-2027-ambitieuse"
+  },
+  {
+   "fichier": "source/web-dae-sia-applications.pdf",
+   "titre": "DAE - Système d'information achat : APProch, PLACE, APPACH, ORME (page web)",
+   "pages": 3,
+   "taille": 37386,
+   "url": "https://www.economie.gouv.fr/dae/la-fonction-achat/systeme-dinformation-achat"
+  },
+  {
+   "fichier": "source/web-dae-ia-experimentation.pdf",
+   "titre": "DAE - L'IA au service des achats publics, une expérimentation lancée par la DAE (18 février 2025, page web)",
+   "pages": 1,
+   "taille": 28454,
+   "url": "https://www.economie.gouv.fr/dae/lia-au-service-des-achats-publics-une-experimentation-lancee-par-la-dae"
+  }
+ ],
+ "08-49 AFA - Signaler c'est protéger, mettre en place un dispositif d'alerte interne (2026)": [
+  {
+   "fichier": "source/afa-alerte-interne.pdf",
+   "titre": "AFA - Signaler c'est protéger, mettre en place un dispositif d'alerte interne et construire une culture de l'alerte éthique (juillet 2026)",
+   "pages": 24,
+   "taille": 428743,
+   "url": "https://www.agence-francaise-anticorruption.gouv.fr/files/files/Signalements/Guide%20alerte/Guide%20mettre%20en%20place%20un%20dispositif%20d%27alerte%20interne%20et%20construire%20une%20culture%20de%20l%27alerte%20%C3%A9thique%20au%20service%20de%20la%20probit%C3%A9%20AFA.pdf"
+  }
  ]
 }

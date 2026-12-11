@@ -1,6 +1,6 @@
 {
  "depot": "pse-bercy",
- "genere": "2026-12-10",
+ "genere": "2026-12-11",
  "modules": [
   {
    "m": "00-10 ANSSI - Rapport d'incident sur les cyberattaques ayant touché la DGFiP (2026)",
@@ -21,6 +21,11 @@
    "m": "04-40 DGFiP - Schéma directeur du numérique et des SI",
    "ajout": "2026-09-04",
    "maj": "2026-09-24"
+  },
+  {
+   "m": "04-41 DGFiP - Schéma directeur du numérique 2026, version du 16 juin 2026",
+   "ajout": "2026-12-11",
+   "maj": "2026-12-11"
   },
   {
    "m": "04-70 Facturation électronique - Guide pratique de démarrage",
@@ -161,6 +166,21 @@
    "m": "08-46 DGFiP - Lexique des concepts fiscaux",
    "ajout": "2026-10-31",
    "maj": "2026-10-31"
+  },
+  {
+   "m": "08-47 Douane - Bilan annuel 2025 de la douane française",
+   "ajout": "2026-12-11",
+   "maj": "2026-12-11"
+  },
+  {
+   "m": "08-48 AFA et DAE - Maîtriser le risque de corruption dans le cycle de l'achat public (2026)",
+   "ajout": "2026-12-11",
+   "maj": "2026-12-11"
+  },
+  {
+   "m": "08-49 AFA - Signaler c'est protéger, mettre en place un dispositif d'alerte interne (2026)",
+   "ajout": "2026-12-11",
+   "maj": "2026-12-11"
   }
  ]
 }

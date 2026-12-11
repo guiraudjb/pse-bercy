@@ -1,0 +1,347 @@
+GUIDE DE MAÎTRISE DU RISQUE DE CORRUPTION DANS LE CYCLE DE L'ACHAT PUBLIC.
+
+LEXIQUE COMPLET.
+
+      L'AFA désigne l'Agence française anticorruption, organisme qui élabore des recommandations pour la prévention des atteintes à la probité.
+
+      La DAE désigne la Direction des achats de l'État, qui pilote le système d'information des achats et la politique achat de l'État.
+
+      Le sigle CCP désigne le Code de la commande publique, qui régit les règles de passation et d'exécution des marchés publics.
+
+      Le sigle CGFP désigne le Code général de la fonction publique, qui définit les obligations déontologiques et les droits des agents publics.
+
+      L'AMO désigne l'assistant à maîtrise d'ouvrage, un prestataire de conseil qui peut présenter des risques de conflits d'intérêts lors de la préparation d'un marché.
+
+      Le sigle DUME désigne le Document Unique de Marché Européen, un formulaire utilisé pour les déclarations des candidats lors de la passation.
+
+      Le sigle RFAR désigne le label Relations fournisseurs et achats responsables, qui atteste de la pertinence de l'organisation et des processus d'un acheteur.
+
+      Le sigle PLACE désigne la plateforme des achats de l'État, qui sert de support à la dématérialisation des procédures de marchés.
+
+      Le sigle APProch désigne le portail permettant aux acheteurs publics de publier leur programmation pour donner de la visibilité aux entreprises.
+
+      Le sigle APPACH désigne l'outil métier des acheteurs conçu pour la conduite de projets d'achat et le pilotage de la performance.
+
+      Le sigle ORME désigne l'application interministérielle permettant de simplifier et sécuriser la rédaction des pièces administratives d'un marché.
+
+      Le sigle SIA désigne le système d'information des achats de l'État, qui joue un rôle clé dans la mise en œuvre de la politique achat.
+
+COURS DÉTAILLÉ.
+
+I. ENJEUX ET CADRE DE LA LUTTE CONTRE LA CORRUPTION.
+
+   A. Importance économique et enjeux de confiance.
+
+      En France, la commande publique représente deux cent trente-trois milliards d’euros, dont cinquante milliards pour le seul périmètre de l’État.
+
+      Ces montants financent des infrastructures, des écoles, des hôpitaux et les services numériques nécessaires au fonctionnement des administrations.
+
+      Chaque euro engagé par l'État ou une collectivité doit prouver son utilité pour nourrir la confiance des citoyens.
+
+      La corruption menace cette confiance : parmi les entreprises ayant participé à un marché public au cours des trois dernières années, dix-neuf pour cent des entreprises françaises estiment avoir été empêchées d'en remporter un en raison de la corruption, contre vingt-cinq pour cent dans l'Union européenne.
+
+      La crédibilité de la parole publique dépend de l'application rigoureuse des règles de la République à tous les acteurs économiques.
+
+   B. Panorama des atteintes à la probité et sanctions.
+
+      La notion d'atteintes à la probité recouvre six infractions pénales que sont la corruption, le trafic d'influence, le favoritisme, la prise illégale d'intérêts, le détournement de fonds publics et la concussion.
+
+      Le délit de favoritisme est l'infraction la plus fréquemment poursuivie dans le domaine de l'achat public, représentant quarante-trois virgule trois pour cent des infractions recensées.
+
+      Les sanctions pour la corruption et le trafic d'influence peuvent atteindre dix ans d'emprisonnement et un million euros d'amende.
+
+      La prise illégale d'intérêts est passible de cinq ans d'emprisonnement et cinq cent mille euros d'amende selon l'article 432-12 du Code pénal.
+
+      Des peines complémentaires sont couramment prononcées, comme la privation du droit d'éligibilité pour environ vingt-cinq pour cent des cas.
+
+      L'exclusion des marchés publics concerne environ huit pour cent des sociétés condamnées.
+
+   C. Le dispositif anticorruption et ses trois piliers.
+
+      En vertu de l'article trois de la loi n° 2016-1691 du neuf décembre deux mille seize, les administrations et collectivités doivent instaurer des mesures de prévention et de détection.
+
+      Le premier pilier repose sur l'engagement de l'instance dirigeante, qui doit adopter une politique de tolérance zéro face au risque d'atteinte à la probité.
+
+      Le deuxième pilier consiste en la connaissance des risques par l'élaboration d'une cartographie des risques d'atteintes à la probité.
+
+      Le troisième pilier concerne la gestion des risques à travers des mesures de prévention, de détection et de remédiation.
+
+      Ces mesures incluent notamment un code de conduite, un dispositif de formation, l'évaluation des tiers et un dispositif d'alerte interne.
+
+      Le dispositif doit également intégrer des contrôles et un audit internes pour assurer la maîtrise des risques.
+
+II. ORGANISATION ET PLANIFICATION DE LA FONCTION ACHATS.
+
+   A. Analyse des achats et anticipation des risques.
+
+      Une connaissance approfondie de la nature des achats, des types de procédures et de la typologie des fournisseurs est indispensable pour identifier les zones de vulnérabilité.
+
+      L'analyse doit permettre de détecter des situations à risque comme la dépendance envers certains fournisseurs ou le risque de favoritisme lié à une mauvaise computation des seuils.
+
+      L'entité peut utiliser des indicateurs tels que la répartition des achats par fournisseur ou la fréquence du recours aux avenants pour évaluer la régularité des procédures.
+
+      Le contrôle de la régularité de la passation et la justification des dérogations sont des axes essentiels pour prévenir les risques d'atteinte à la probité.
+
+   B. Programmation pluriannuelle et transparence.
+
+      La réalisation d'une programmation des achats sur plusieurs années permet d'anticiper les pics d'activité et de limiter les risques de fractionnement illégal des besoins.
+
+      Une programmation transparente et sincère aide à éviter le saucissonnage qui consiste à diviser un besoin en plusieurs achats successifs pour utiliser des procédures plus souples.
+
+      L'outil de programmation pluriannuelle peut inclure l'estimation financière, la période envisagée du marché et l'identité du titulaire actuel.
+
+      Le portail APProch permet aux acheteurs de publier leurs projets d'achats pour donner de la visibilité aux entreprises et élargir l'accès à la commande publique.
+
+      Les données essentielles des marchés dont la valeur est supérieure ou égale à quarante mille euros HT doivent être publiées sur le portail data.gouv.fr dans les deux mois suivant la notification.
+
+   C. Organisation de la fonction et label RFAR.
+
+      La formalisation des règles et procédures internes dans un guide ou un recueil est un préalable nécessaire pour prévenir le favoritisme.
+
+      L'intégration des acheteurs et des prescripteurs au sein d'une communauté de l'achat favorise le partage d'expériences et la professionnalisation continue.
+
+      L'organisation doit assurer la collégialité des instances comme les commissions d'appel d'offres ou les commissions d'analyse des offres.
+
+      Le processus de labellisation RFAR permet de tester la pertinence de l'organisation et de soumettre les processus à un contrôle extérieur périodique.
+
+      Ce label est adossé à la norme ISO20400:2017 et distingue les organisations qui entretiennent des relations durables et responsables avec leurs fournisseurs.
+
+III. FONDEMENTS DE LA DÉMARCHE DE GESTION DES RISQUES.
+
+   A. Engagement des instances dirigeantes.
+
+      L'engagement des instances dirigeantes constitue le socle fondamental d'une démarche anticorruption pour une entité publique. Il se manifeste par l'adoption d'une politique de tolérance zéro face aux comportements contraires à l'intégrité et à la probité.
+
+      Cet engagement implique la prise en compte de l'anticorruption dans les procédures et les politiques de l'organisation. Il nécessite également de placer la gouvernance du programme de conformité au plus haut niveau de la structure.
+
+      Les instances dirigeantes doivent mettre en place une politique de communication interne et externe adaptée. Elles ont aussi la responsabilité de mobiliser des ressources suffisantes et de désigner un responsable du dispositif anticorruption doté d'indépendance.
+
+      Pour les services de l'État, les instances dirigeantes incluent le ministre, le secrétaire général, le directeur d'administration centrale, le préfet de département ou de région et le responsable de services déconcentrés.
+
+      Dans les collectivités territoriales, elles comprennent le maire, le président d'un établissement public de coopération intercommunale, de conseil départemental ou régional, ainsi que les membres de l'assemblée délibérante et les directeurs généraux des services.
+
+   B. Méthodologie de la cartographie des risques.
+
+      La cartographie des risques vise à identifier, évaluer et hiérarchiser les risques d'atteintes à la probité inhérents aux activités de l'entité. Elle permet de définir un plan d'action prioritaire pour mieux maîtriser ces risques.
+
+      La première étape consiste à clarifier le rôle et les responsabilités de chacun dans l'élaboration et la mise à jour de la cartographie. L'instance dirigeante valide l'exercice et alloue les moyens nécessaires.
+
+      La deuxième étape est l'identification des risques inhérents aux activités de l'entité à travers la revue des processus. Pour l'achat public, cela inclut le sourcing, l'analyse des candidatures et des offres, ou encore l'exécution du marché.
+
+      La troisième étape est l'évaluation de l'exposition aux risques de corruption pour déterminer les risques bruts. Cette évaluation se fait sans prendre en compte les mesures de prévention déjà existantes.
+
+      Le calcul du risque brut résulte de la multiplication de la note d'impact par la note d'occurrence. L'impact est évalué selon des critères comme le financier, la réputation, la responsabilité, l'opérationnel ou l'humain.
+
+   C. Évaluation et hiérarchisation des risques nets.
+
+      La détermination du risque net consiste à réévaluer le risque brut en intégrant l'efficacité des moyens de prévention déjà mis en œuvre. Ces moyens incluent les processus, les procédures, les contrôles et les formations.
+
+      L'évaluation permet de mesurer l'adéquation des dispositifs de maîtrise pour identifier les lacunes du système. La cotation du risque net sert ensuite de base pour définir le degré d'acceptabilité des risques cartographiés.
+
+      Une fois les risques nets déterminés, ils sont reportés sur un tableau de synthèse pour permettre leur hiérarchisation. L'entité doit alors décider de renforcer la maîtrise des risques dont le niveau est jugé insuffisant.
+
+      Le plan d'action qui en découle doit préciser les mesures correctives, les responsables de leur mise en œuvre, les échéances et les points de contrôle. Ces actions visent à diminuer l'occurrence ou l'impact des risques identifiés.
+
+      La cartographie doit être écrite, structurée et présentée de manière synthétique aux instances dirigeantes. Elle doit être régulièrement mise à jour en fonction de l'évolution de l'activité ou de l'environnement de l'entité.
+
+IV. MESURES DE PRÉVENTION ET OBLIGATIONS DÉONTOLOGIQUES.
+
+   A. Mise en œuvre des obligations et du code de conduite.
+
+      Les agents publics doivent exercer leurs fonctions avec dignité, impartialité, intégrité et probité selon l'article L. cent vingt et un-1 du Code général de la fonction publique.
+
+      Le code de conduite est un document qui recense les comportements attendus des agents et illustre les attitudes à proscrire pour prévenir les atteintes à la probité.
+
+      Ce document doit être adapté aux risques identifiés par la cartographie et peut inclure des précisions sur la gestion des cadeaux, des invitations ou l'usage des réseaux sociaux.
+
+      L'entité doit assurer une large diffusion du code de conduite par des moyens internes comme l'intranet ou externes comme la publication sur le site institutionnel.
+
+      Le non respect des règles du code de conduite peut entraîner des sanctions disciplinaires ou pénales pour les agents concernés.
+
+   B. Gestion des conflits d'intérêts et déclarations.
+
+      Un conflit d'intérêts est une situation d'interférence entre un intérêt public et des intérêts privés susceptible d'influencer l'exercice indépendant et objectif d'une fonction.
+
+      L'agent public a l'obligation de prévenir ou de faire cesser immédiatement toute situation de conflit d'intérêts conformément à l'article L. cent vingt et un-4 du Code général de la fonction publique.
+
+      La déclaration d'intérêts permet de recenser les activités, mandats et participations afin d'anticiper les risques, tandis que la déclaration d'absence de conflit d'intérêts est une attestation simplifiée.
+
+      Le déport est l'acte par lequel un agent ou un élu s'abstient ou cesse d'intervenir dans une situation de conflit d'intérêts pour garantir l'impartialité.
+
+      Les changements d'activité ou les cumuls d'activités doivent être encadrés pour éviter que des liens entre le secteur public et le secteur privé ne créent des risques de corruption.
+
+   C. Évaluation de l'intégrité et des risques liés aux tiers.
+
+      L'évaluation de l'intégrité porte sur les opérateurs économiques candidats, les soumissionnaires, les titulaires de marchés et les sous-traitants.
+
+      Le Code de la commande publique prévoit des exclusions de plein droit pour les condamnations définitives liées à la corruption, au trafic d'influence, à la prise illégale d'intérêts ou à la concussion.
+
+      L'acheteur peut également décider d'exclure un candidat qui crée une situation de conflit d'intérêts lorsqu'il ne peut y être remédié par d'autres moyens selon l'article L. deux mille cent quarante et un-10 du code de la commande publique.
+
+      La démarche d'évaluation peut s'appuyer sur le dossier de candidature, des recherches en source ouverte ou l'envoi de questionnaires sur les dispositifs de prévention des tiers.
+
+      Pour les marchés de prestations intellectuelles, une vigilance particulière est requise pour éviter que l'assistant à maîtrise d'ouvrage n'oriente le besoin en faveur de partenaires.
+
+   D. Dispositif de formation et de sensibilisation.
+
+      Un dispositif de formation efficace permet de construire une culture d'intégrité et de faire comprendre aux agents comment identifier et réagir aux atteintes à la probité.
+
+      Les acteurs les plus exposés comme les acheteurs, prescripteurs et décideurs doivent bénéficier de formations approfondies sur les risques et les obligations juridiques.
+
+      Les agents des services supports, tels que les services comptables ou financiers, peuvent recevoir des actions de sensibilisation sur les enjeux de la lutte contre la corruption.
+
+      Les formations doivent idéalement s'appuyer sur des cas pratiques et des scénarios personnalisés pour être en adéquation avec les contraintes opérationnelles des agents.
+
+      L'efficacité du dispositif peut être suivie par des indicateurs comme le taux de couverture de la formation ou le nombre d'heures de formation consacrées à l'anticorruption.
+
+V. MÉCANISMES DE DÉTECTION ET DE SIGNALEMENT.
+
+   A. Contrôle interne et audit interne.
+
+      Le contrôle interne regroupe les dispositifs permanents visant à gérer les risques et à définir les mesures de contrôle. Il s'articule autour de deux niveaux, le premier comprenant l'autocontrôle, les contrôles mutuels, les contrôles automatisés et les contrôles de supervision.
+
+      Le second niveau de contrôle interne est effectué par des acteurs indépendants du processus opérationnel pour s'assurer de l'efficacité des contrôles de premier niveau. Une organisation adaptée repose sur la documentation exhaustive, une traçabilité rigoureuse et une gestion des délégations de signature.
+
+      L'audit interne est une activité indépendante et objective qui apporte une assurance sur le degré de maîtrise des opérations. Il intervient de manière ponctuelle et périodique pour évaluer l'efficacité du contrôle interne et émettre des recommandations.
+
+      L'audit interne peut porter sur les étapes du cycle des achats, sur les acteurs ou sur des points clés comme le recours à la négociation ou l'application des pénalités. Il doit être orienté par la cartographie des risques pour être pleinement efficace.
+
+   B. Dispositifs d'alerte interne et externe.
+
+      Le dispositif d'alerte interne permet aux agents et aux titulaires de marchés de signaler des comportements contraires au code de conduite. Il doit garantir la confidentialité de l'identité de l'auteur, des faits et des personnes visées.
+
+      Les organisations de plus de cinquante agents, les administrations de l'État et les collectivités territoriales de plus de dix mille habitants sont tenues de mettre en place ce dispositif. La procédure doit préciser les services chargés de recueillir et de traiter les signalements.
+
+      L'alerte externe peut être adressée à des autorités compétentes comme l'AFA, la DGCCRF ou l'autorité de la concurrence. Les juridictions financières comme la Cour des comptes peuvent également être saisies via une plateforme de signalement.
+
+      L'AFA a reçu huit cent deux signalements en deux mille vingt-quatre, ce qui représente une augmentation de quatre-vingt-quatre pour cent par rapport à l'année deux mille vingt-trois. Le Défenseur des droits accompagne également les lanceurs d'alerte pour protéger leurs droits et libertés.
+
+   C. Obligation de signalement au procureur.
+
+      L'article quarante alinéa deux du Code de procédure pénale impose à toute autorité, officier public ou fonctionnaire de signaler sans délai un crime ou un délit dont il a connaissance dans l'exercice de ses fonctions.
+
+      Ce signalement doit être adressé au procureur de la République en transmettant tous les renseignements et actes relatifs aux faits. L'agent n'est pas contraint de passer par sa voie hiérarchique pour effectuer ce signalement.
+
+      Le fait de recourir à un dispositif d'alerte interne ne décharge pas l'agent de son obligation légale d'alerter le procureur. Les auteurs de signalements basés sur l'article quarante du Code de procédure pénale bénéficient des mêmes protections que les lanceurs d'alerte.
+
+VI. BONNES PRATIQUES OPÉRATIONNELLES PAR PHASE DU CYCLE.
+
+   A. Phase de préparation et détermination du besoin.
+
+      Le sourcing doit être organisé de manière transparente en communiquant de façon identique sur les besoins de l'acheteur via des réunions sur les intentions d'achats ou la publication de la programmation pluriannuelle.
+
+      Il convient de formaliser l'invitation au sourcing par des invitations normées transmises directement aux opérateurs économiques ou par un tirage au sort de l'ordre de passage.
+
+      La collégialité est essentielle lors des réunions internes avant l'écriture du cahier des charges et peut passer par la création d'un binôme acheteur et prescripteur.
+
+      La traçabilité des échanges doit être assurée par la rédaction de comptes rendus écrits ou de grilles d'entretien fournisseurs afin de contrôler la diffusion des informations obtenues.
+
+      La détermination du besoin doit être objectivée en exploitant les résultats du sourcing et en favorisant le parangonnage sur le même type d'achat par des acteurs similaires.
+
+      L'acheteur doit contrôler la neutralité des spécifications techniques et vérifier la cohérence entre le projet et l'évaluation financière qui en découle.
+
+   B. Phase de passation et analyse des offres.
+
+      La publicité doit être organisée pour assurer la meilleure audience possible en évitant les périodes de congés ou de fortes activités qui pourraient restreindre la concurrence.
+
+      Les échanges avec les opérateurs économiques durant la passation doivent être centralisés par un pôle référent et effectués via le profil d'acheteur pour garantir la traçabilité.
+
+      L'analyse des candidatures et des offres doit reposer sur la collégialité et la possibilité d'anonymiser les dossiers pour faciliter les contrôles croisés.
+
+      Il est recommandé d'utiliser une échelle de notation et des tableaux de critères préformatés afin d'éviter toute adaptation des critères en cours d'analyse.
+
+      La séparation de l'analyse financière et de l'analyse technique est une bonne pratique pour garantir l'impartialité du processus.
+
+      En cas de recours à la négociation, l'acheteur doit assurer la traçabilité des échanges par la production de procès-verbaux ou de comptes rendus de négociation.
+
+   C. Phase d'exécution et suivi des prestations.
+
+      Les modifications du marché en cours d'exécution doivent faire l'objet d'un processus décisionnel transparent et collégial incluant la validation des changements par l'autorité compétente.
+
+      Le suivi financier nécessite une séparation des tâches entre le signataire du bon de commande et l'agent en charge de la validation du service fait.
+
+      L'acheteur doit vérifier régulièrement la cohérence des stocks au regard des dépenses constatées et l'exactitude des prix de règlement sur un échantillon statistique.
+
+      Le contrôle de la bonne réalisation des prestations doit s'appuyer sur la vérification du lien entre la prestation et le cahier des charges par des contrôles de conformité.
+
+      L'audit du contrôle du service fait doit permettre de vérifier la réalité des commandes par des tests sur un échantillon de bons de livraison ou de procès-verbaux de réception.
+
+      Le bilan d'exécution doit être réalisé de manière collégiale et intégrer les retours d'expérience des agents intervenus sur le marché.
+
+   D. Gestion spécifique des prestations intellectuelles.
+
+      Les contrats de conseil doivent inclure dans les CCAP une clause rappelant les obligations de neutralité, de probité et d'intégrité des agents publics.
+
+      Une clause de prévention des conflits d'intérêts doit être prévue pour que le prestataire déclare l'absence de conflit d'intérêts avant le démarrage des prestations.
+
+      Le titulaire est tenu d'informer immédiatement l'acheteur de l'apparition de tout conflit d'intérêts survenant pendant toute la durée de l'exécution du marché.
+
+      En cas de conflit d'intérêts ne pouvant être remédié par d'autres moyens, l'acheteur peut exclure le candidat sur le fondement de l'article L. deux mille cent quarante et un-10 du code de la commande publique.
+
+      Une clause de confidentialité doit imposer la restitution ou la destruction irréversible des données et documents à l'achèvement de la mission.
+
+      L'identification du titulaire doit être claire dans les signatures électroniques pour éviter toute confusion entre les consultants et les agents de l'administration.
+
+VII. MODERNISATION ET OUTILS NUMÉRIQUES DE L'ACHAT.
+
+   A. Le système d'information des achats de l'État.
+
+      Le système d'information des achats, ou SIA, est piloté par la direction des achats de l'État en lien avec l'AIFE et l'ensemble des ministères.
+
+      Ce système joue un rôle clé dans la mise en œuvre et le suivi de la politique des achats de l'État en visant la simplification et la dématérialisation.
+
+      La feuille de route deux mille vingt-six à deux mille vingt-sept du SIA s'articule autour de cinq axes stratégiques, dont la stabilisation du fonctionnement et la fiabilisation des données.
+
+      Un axe majeur de cette feuille de route consiste à utiliser l'intelligence artificielle au service de l'achat pour optimiser les processus.
+
+      Le SIA prévoit également de renforcer les outils de pilotage par la donnée et de préparer le déploiement de PLACE auprès de nouveaux utilisateurs hors État.
+
+   B. Les applications métiers et portails de transparence.
+
+      Le portail APProch permet aux entreprises d'identifier les projets d'achats des services de l'État, des établissements publics et des collectivités territoriales.
+
+      En février deux mille vingt-six, neuf mille cent cinquante projets d'achats étaient publiés sur APProch et neuf mille six cent vingt-sept entreprises étaient inscrites sur la plateforme.
+
+      La plateforme PLACE est l'outil de dématérialisation des procédures de marchés de l'État permettant aux entreprises de consulter et répondre aux consultations.
+
+      L'application APPACH est l'outil métier des acheteurs conçu pour fiabiliser les informations et piloter les projets d'achat de manière interconnectée.
+
+      L'outil ORME permet de simplifier et sécuriser la rédaction des pièces administratives grâce à l'utilisation de modèles appelés canevas.
+
+   C. L'expérimentation de l'intelligence artificielle.
+
+      La direction des achats de l'État a initié une réflexion interministérielle fin deux mille vingt-quatre pour identifier les apports des outils d'IA dans le domaine des achats.
+
+      Cette démarche collaborative a réuni quarante-quatre agents de la DAE, des services acheteurs ministériels et des établissements publics.
+
+      L'expérimentation se concentre sur six cas d'usage prioritaires, dont l'aide à la production documentaire et le sourçage des fournisseurs.
+
+      L'IA est également étudiée pour la rédaction des documents contractuels, l'aide à la production des avis des responsables ministériels des achats et l'analyse des offres.
+
+      La production des indicateurs de performance constitue le dernier cas d'usage identifié pour optimiser l'efficience des processus d'achat.
+
+      La consolidation des résultats et des retours d'expérience de cette phase de test est prévue pour la fin du premier semestre deux mille vingt-cinq.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre le contrôle interne qui est permanent et les audits internes qui sont ponctuels.
+
+      La corruption active concerne le corrupteur tandis que la corruption passive concerne l'agent public qui reçoit l'avantage.
+
+      Le favoritisme est une infraction qui peut être constituée même en l'absence d'enrichissement personnel ou de préjudice financier.
+
+      La prise illégale d'intérêts ne nécessite pas que l'agent ait tiré un profit personnel pour être caractérisée.
+
+      La cartographie des risques peut être spécifique à l'achat ou intégrée à une cartographie générale de l'entité.
+
+EXEMPLES CITÉS.
+
+      En deux mille vingt-quatre, les marchés publics en France représentaient un montant annuel de deux cent trente-trois virgule deux milliards d’euros pour deux cent vingt-deux mille trois cent quatre-vingt-trois marchés.
+
+      Selon l'Eurobaromètre business deux mille vingt-six, vingt-six pour cent des entreprises françaises estiment avoir été empêchées de remporter un marché public à cause de la corruption.
+
+      Le délit de favoritisme est l'infraction la plus fréquemment poursuivie avec quarante-trois virgule trois pour cent des cas recensés par l'AFA.
+
+      Un maire a été condamné pour favoritisme après avoir fractionné le montant de deux marchés pour échapper au seuil de publicité.
+
+      L'article quarante alinéa deux du code de procédure pénale oblige tout fonctionnaire à signaler sans délai un crime ou un délit au procureur.
